@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PrepAcademy | Portal Optimizado</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/switch.css">
+</head>
+<body>
+
+    <svg class="svg-filters">
+        <filter id="gooey-mobile">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur" />
+            <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -8" result="goo" />
+            <feComposite in="SourceGraphic" in2="goo" operator="atop" />
+        </filter>
+    </svg>
+
+    <div class="bg-canvas">
+        <div class="blob blob-ib"></div>
+        <div class="blob blob-pre"></div>
+    </div>
+
+    <div class="sculpture">
+        <div class="logo">Prep<span>Academy</span></div>
+        
+        <div class="options">
+            <a href="mainmenus/indexpd.html" class="art-card ib" onclick="setMode('ib')">
+                <div class="icon-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                    </svg>
+                </div>
+                <div>
+                    <strong>Programa Diploma</strong>
+                    <span>Recursos IB World</span>
+                </div>
+            </a>
+
+            <a href="mainmenus/indexpre.html" class="art-card pre" onclick="setMode('pre')">
+                <div class="icon-wrap">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="#f97316" stroke-width="2">
+                        <path d="M3 21h18M3 10v11M21 10v11M12 3l7 7H5l7-7zM7 21v-4a5 5 0 0 1 10 0v4"/>
+                    </svg>
+                </div>
+                <div>
+                    <strong>Preparación PRE</strong>
+                    <span>PUCP • San Marcos • UNI</span>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        function setMode(mode) {
+            localStorage.setItem('selectedMode', mode);
+        }
+    </script>
+</body>
+</html>
